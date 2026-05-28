@@ -1,33 +1,157 @@
+/* app/globals.css */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* :root {
+	--font-shabnam: "Shabnam", "system-ui", "Segoe UI", "Roboto", sans-serif;
+} */
+
+
+/* globals.css */
+
+/* ========== Light Mode (Default) ========== */
 :root {
-  --foreground-rgb: 0, 0, 0;
-  --background-start-rgb: 214, 219, 220;
-  --background-end-rgb: 255, 255, 255;
+  /* Primary */
+  --primary-50: #F4F7F7;
+  --primary-100: #E3E9EA;
+  --primary-200: #CAD5D7;
+  --primary-300: #A6B9BA;
+  --primary-400: #799497;
+  --primary-500: #5E787C;
+  --primary-600: #53686C;
+  --primary-700: #465558;
+  --primary-800: #3E494C;
+  --primary-900: #373F42;
+  --primary-950: #22282A;
+
+  /* Neutral */
+  --neutral-50: #FAFAFA;
+  --neutral-100: #F5F5F5;
+  --neutral-200: #E5E5E5;
+  --neutral-300: #D4D4D4;
+  --neutral-400: #737373;
+  --neutral-500: #525252;
+  --neutral-600: #525252;
+  --neutral-700: #404040;
+  --neutral-800: #262626;
+  --neutral-900: #171717;
+  --neutral-950: #0A0A0A;
+
+  /* Green */
+  --green-50: #F0FDF4;
+  --green-100: #DCFCE7;
+  --green-200: #B9F8CF;
+  --green-300: #7BF1A8;
+  --green-400: #05DF72;
+  --green-500: #00C950;
+  --green-600: #00A63E;
+  --green-700: #008236;
+  --green-800: #016630;
+  --green-900: #0D542B;
+  --green-950: #032E15;
+
+  /* Yellow */
+  --yellow-50: #FEFCE8;
+  --yellow-100: #FEF9C2;
+  --yellow-200: #FFF085;
+  --yellow-300: #FFDF20;
+  --yellow-400: #FDC700;
+  --yellow-500: #F0B100;
+  --yellow-600: #D08700;
+  --yellow-700: #A65F00;
+  --yellow-800: #894B00;
+  --yellow-900: #733E0A;
+  --yellow-950: #432004;
+
+  /* Red */
+  --red-50: #FEF2F2;
+  --red-100: #FFE2E2;
+  --red-200: #FFC9C9;
+  --red-300: #FFA2A2;
+  --red-400: #FF6467;
+  --red-500: #FB2C36;
+  --red-600: #E7000B;
+  --red-700: #C10007;
+  --red-800: #9F0712;
+  --red-900: #82181A;
+  --red-950: #460809;
+
+  /* Black & White */
+  --black: #000000;
+  --white: #FFFFFF;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --foreground-rgb: 255, 255, 255;
-    --background-start-rgb: 0, 0, 0;
-    --background-end-rgb: 0, 0, 0;
-  }
-}
+/* ========== Dark Mode ========== */
+.dark {
+  /* Primary (Dark: معکوس سایه‌ها برای خوانایی بهتر) */
+  --primary-50: #22282A;
+  --primary-100: #373F42;
+  --primary-200: #3E494C;
+  --primary-300: #465558;
+  --primary-400: #53686C;
+  --primary-500: #5E787C;
+  --primary-600: #799497;
+  --primary-700: #A6B9BA;
+  --primary-800: #CAD5D7;
+  --primary-900: #E3E9EA;
+  --primary-950: #F4F7F7;
 
-body {
-  color: rgb(var(--foreground-rgb));
-  background: linear-gradient(
-      to bottom,
-      transparent,
-      rgb(var(--background-end-rgb))
-    )
-    rgb(var(--background-start-rgb));
-}
+  /* Neutral (Dark) */
+  --neutral-50: #0A0A0A;
+  --neutral-100: #171717;
+  --neutral-200: #262626;
+  --neutral-300: #404040;
+  --neutral-400: #525252;
+  --neutral-500: #525252;
+  --neutral-600: #737373;
+  --neutral-700: #D4D4D4;
+  --neutral-800: #E5E5E5;
+  --neutral-900: #F5F5F5;
+  --neutral-950: #FAFAFA;
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
-  }
+  /* Green (Dark) */
+  --green-50: #032E15;
+  --green-100: #0D542B;
+  --green-200: #016630;
+  --green-300: #008236;
+  --green-400: #00A63E;
+  --green-500: #00C950;
+  --green-600: #05DF72;
+  --green-700: #7BF1A8;
+  --green-800: #B9F8CF;
+  --green-900: #DCFCE7;
+  --green-950: #F0FDF4;
+
+  /* Yellow (Dark) */
+  --yellow-50: #432004;
+  --yellow-100: #733E0A;
+  --yellow-200: #894B00;
+  --yellow-300: #A65F00;
+  --yellow-400: #D08700;
+  --yellow-500: #F0B100;
+  --yellow-600: #FDC700;
+  --yellow-700: #FFDF20;
+  --yellow-800: #FFF085;
+  --yellow-900: #FEF9C2;
+  --yellow-950: #FEFCE8;
+
+  /* Red (Dark) */
+  --red-50: #460809;
+  --red-100: #82181A;
+  --red-200: #9F0712;
+  --red-300: #C10007;
+  --red-400: #E7000B;
+  --red-500: #FB2C36;
+  --red-600: #FF6467;
+  --red-700: #FFA2A2;
+  --red-800: #FFC9C9;
+  --red-900: #FFE2E2;
+  --red-950: #FEF2F2;
+
+  /* Black & White (معکوس) */
+  --black: #FFFFFF;
+  --white: #000000;
 }
